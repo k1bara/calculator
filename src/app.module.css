@@ -1,0 +1,31 @@
+.app {
+	text-align: center;
+	max-height: 450px;
+	max-width: 450px;
+	margin: 0 auto;
+}
+.screen {
+	font-size: 40px;
+	border: 1px solid #222;
+}
+.resultScreen {
+	color: green;
+}
+.buttons {
+	display: flex;
+}
+.leftGroup {
+	width: 240px;
+}
+.button {
+	width: 60px;
+	height: 60px;
+	margin: 10px;
+	font-size: 30px;
+}
+.rightGroup {
+	grid-auto-rows: auto;
+	margin-left: 30px;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+}
